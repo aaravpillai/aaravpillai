@@ -1,4 +1,6 @@
 hi there 👋
+
+
 i'm aarav pillai, based in bangalore. i run an independent research lab called qinārā, and previously lectured at the ual creative computing institute.
 
 my practice: building creative ml, and examining how it can empower marginalised communities while interrogating the power structures inside technological systems. i'm a data scientist by training, alongside being a published poet and fiction writer.
