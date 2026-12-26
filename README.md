@@ -1,15 +1,12 @@
-### hi there 👋 
+hi there 👋
+i'm aarav pillai, based in bangalore. i run an independent research lab called qinārā, and previously lectured at the ual creative computing institute.
 
-i currently run an independent research lab called qinārā ai. i previously worked as an associate lecturer at the ual creative computing institute, where i facilitated lab sessions and code walkthroughs for the msc data science & ai for the creative industries + ma/msc computing & creative industry programmes.
+my practice: building creative ml, and examining how it can empower marginalised communities while interrogating the power structures inside technological systems. i'm a data scientist by training, alongside being a published poet and fiction writer.
 
-my practice focuses on building creative ml models, and examining how it can be used to empower marginalised communities; while also critically interrogating the hegemonic power structures embedded within technological systems.
+currently working on building [queer kanoon](https://aaravpillai.github.io/queer-kanoon/) — anonymous, cited, plain-language legal information for queer people in india, multilingual (english + kannada for now), no login, no question stored. embeddings retrieval + small llm in the browser, answers only from a curated corpus, says "i don't know yet" rather than guessing at law. legal assistant, not a lawyer. supported by the godrej queer india fellowship.
 
-outside of work, i enjoy reading philosophy, curating endless playlists, photographing beautiful places and people, and writing poetry. feel free to get in touch if you would like to discuss a project, or just have a chat. 
-
-🌱 i’m currently learning: p5.js for making visual art   
-👯 i’m looking to collaborate on: exploring techno-orientalism in science fiction films   
-📫 reach me via email: aarav@qinaraailab.org   
-💬 talk to me about: user research or creative AI   
-⚡ fun fact about me: i love collecting cat postcards   
-
-<br />
+📫 work.aaravpillai@gmail.com
+🌱 currently learning: p5.js for making visual art
+👯 looking to collaborate on: exploring techno-orientalism in science fiction films
+💬 talk to me about: user research, machine learning, legal tech
+⚡ fun fact: i love collecting cat postcards
